@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sigfig
-  version: "1.4.0"
+  version: "1.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/sigfig-${{ version }}.tar.gz
-  sha256: ea818f83bffa2ee4d1dce7d4afcfddc03a9214b8aa952be4ad47b4996eba8e70
+  sha256: 073e5cb9d23c3504e022b337d8a018cffb34f2bf451a123de66c34df9d200d20
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
